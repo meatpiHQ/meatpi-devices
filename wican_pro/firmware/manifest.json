@@ -4,19 +4,57 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-11-23T10:06:06Z",
+  "updated": "2026-11-29T20:49:53Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
     },
     "beta": {
-      "latest": "6.0.0-beta.15"
+      "latest": "6.0.0-beta.16"
     },
     "alfa": {
-      "latest": "6.0.0-beta.15"
+      "latest": "6.0.0-beta.16"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.16",
+      "fw_version": "6.0.0-beta.16",
+      "fw_build": "v6.0.0p-beta.16",
+      "commit": "a707b79f02192d3ceaf25c91a6cfccf24b8fd007",
+      "tag": "v6.0.0p-beta.16",
+      "channel": "beta",
+      "date": "2026-11-29",
+      "summary": "Sixteenth beta: CAN filters on MS, single-wire and CH CAN, app keys in place of the admin password, J2534 over Bluetooth, and many fixes.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.16.md",
+      "image": {
+        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.16/wican-fw_obd_pro_v6.0.0-beta.16.bin",
+        "size": 4219760,
+        "sha256": "bebe1e7adc0fda762650752760efdf335b266a69fdf21f563eca0904bdd330b7",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.16/wican-fw_obd_pro_v6.0.0-beta.16.zip",
+        "size": 2588640,
+        "sha256": "b3b2e0a30b8f423b35a96efee4ca6d870d7a3a2ddd6a5527943ed7daf62a70aa"
+      },
+      "bootloader": {
+        "sha256": "467329fea7ba5115ee9a6b8916b41e0b9688375713b2c7b06da156e91e9e1776"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.15",
       "fw_version": "6.0.0-beta.15",
