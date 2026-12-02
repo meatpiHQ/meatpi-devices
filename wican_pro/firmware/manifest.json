@@ -4,19 +4,57 @@
   "model": "WiCAN PRO",
   "project_name": "wican-fw_obd_pro",
   "source_repo": "meatpiHQ/wican-fw",
-  "updated": "2026-11-29T20:49:53Z",
+  "updated": "2026-12-02T21:41:44Z",
   "channels": {
     "stable": {
       "latest": "4.51.0"
     },
     "beta": {
-      "latest": "6.0.0-beta.16"
+      "latest": "6.0.0-beta.17"
     },
     "alfa": {
-      "latest": "6.0.0-beta.16"
+      "latest": "6.0.0-beta.17"
     }
   },
   "releases": [
+    {
+      "version": "6.0.0-beta.17",
+      "fw_version": "6.0.0-beta.17",
+      "fw_build": "v6.0.0p-beta.17",
+      "commit": "53b50c044ca7638f4f0264bdd4d8c5e54db0770a",
+      "tag": "v6.0.0p-beta.17",
+      "channel": "beta",
+      "date": "2026-12-02",
+      "summary": "Seventeenth beta: sleep control for apps and Home Assistant, CAN IDs per connection, ECU flashing from scripts, and four fixes.",
+      "notes": "wican_pro/firmware/notes/6.0.0-beta.17.md",
+      "image": {
+        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.17/wican-fw_obd_pro_v6.0.0-beta.17.bin",
+        "size": 4259696,
+        "sha256": "6a7c9f0c3395d6d7736ed3769822588726be2d582e097e8cd1abb9291390bc82",
+        "project_name": "wican-fw_obd_pro"
+      },
+      "flash_zip": {
+        "url": "https://github.com/meatpiHQ/meatpi-devices/releases/download/wican_pro-6.0.0-beta.17/wican-fw_obd_pro_v6.0.0-beta.17.zip",
+        "size": 2612254,
+        "sha256": "32eccad8d97547958215d5b33fa9869ecf8feea1ab87b4b052e690f2e1dade93"
+      },
+      "bootloader": {
+        "sha256": "df974994cfe1ac437de97380987d85ceadddaa54fda6e0f1cc92ffd0ac22b053"
+      },
+      "layout": {
+        "md5": "35c16cb5677477a27c662bd912582329",
+        "table": "wican_pro/firmware/layouts/35c16cb5677477a27c662bd912582329.csv"
+      },
+      "layout_from": {
+        "225242e6822a60aa93a9a67abd9442ed": {
+          "migration": "wipe",
+          "wipes": [
+            "storage"
+          ]
+        }
+      },
+      "yanked": false
+    },
     {
       "version": "6.0.0-beta.16",
       "fw_version": "6.0.0-beta.16",
